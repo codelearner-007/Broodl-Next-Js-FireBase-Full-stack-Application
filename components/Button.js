@@ -7,10 +7,11 @@ const fugaz = Fugaz_One({
 });
 
 const Button = (props) => {
-  const { text, dark, full } = props;
+  const { text, dark, full, clickHandler } = props;
 
   return (
     <button
+      onClick={clickHandler}
       className={
         "rounded-full overflow-hidden border-2 hover:opacity-60  border-solid border-indigo-600 " +
         (dark ? " text-white bg-indigo-600 " : "text-indigo-600 ") +
