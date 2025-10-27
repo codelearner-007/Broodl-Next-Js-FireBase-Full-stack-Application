@@ -1,9 +1,9 @@
 "use client";
 
 import React, { useState } from "react";
-import { Fugaz_One } from "next/font/google";
 import Button from "./Button";
 import { useAuth } from "@/context/AuthContext";
+import { Fugaz_One } from "next/font/google";
 
 const fugaz = Fugaz_One({
   weight: ["400"], // optional
