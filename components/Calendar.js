@@ -53,7 +53,7 @@ export default function Calendar(props) {
 
   const numericMonth = monthArr.indexOf(selectedMonth);
   const data = completeData?.[selectedYear]?.[numericMonth] || {};
-  console.log("This month Data", completeData?.[selectedYear]?.[selectedMonth]);
+  console.log("This month Data", completeData?.[selectedYear]?.[numericMonth]);
 
   function handleIncrementMonth(val) {
     // +1 -1
